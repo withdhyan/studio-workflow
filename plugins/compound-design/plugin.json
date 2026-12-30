@@ -1,0 +1,8 @@
+{
+  "name": "compound-design",
+  "displayName": "Compound Design",
+  "version": "0.3.0",
+  "description": "Compound Design for Antigravity: captures screens, validates evidence and a11y, enforces Taste Canon, and compounds design decisions.",
+  "author": { "name": "Holon Research" },
+  "license": "MIT"
+}

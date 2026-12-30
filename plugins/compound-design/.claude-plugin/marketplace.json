@@ -1,0 +1,15 @@
+{
+  "name": "compound-design",
+  "owner": {
+    "name": "Holon Research"
+  },
+  "plugins": [
+    {
+      "name": "compound-design",
+      "source": "./",
+      "version": "0.2.0",
+      "description": "Compound Design: make any screen better. Captures the screens, finds what is wrong as evidence, fixes it in your taste."
+    }
+  ],
+  "description": "Compound Design: private marketplace for the cd plugin."
+}

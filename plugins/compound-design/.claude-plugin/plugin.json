@@ -1,0 +1,21 @@
+{
+  "name": "compound-design",
+  "version": "0.2.0",
+  "description": "Compound Design: make any screen better. Captures the screens, finds what is wrong as evidence, fixes it in your taste. Private v1.",
+  "author": { "name": "Holon Research" },
+  "license": "MIT",
+  "userConfig": {
+    "taste_path": {
+      "type": "string",
+      "title": "Taste file",
+      "description": "Where your personal taste rules live. Default ~/.cd/taste.json (override: CD_TASTE_PATH).",
+      "required": false
+    },
+    "privacy_terms": {
+      "type": "string",
+      "title": "Privacy terms file",
+      "description": "A file of terms that must never be committed or written as a taste rule (override: CD_PRIVACY_TERMS).",
+      "required": false
+    }
+  }
+}

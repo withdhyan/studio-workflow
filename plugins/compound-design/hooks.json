@@ -1,0 +1,11 @@
+{
+  "cd-eye-receipt-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/receipt-guard.mjs",
+        "timeout": 20
+      }
+    ]
+  }
+}

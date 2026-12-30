@@ -1,0 +1,12 @@
+{
+  "name": "founder-kit",
+  "displayName": "Founder Kit",
+  "version": "2.0.0",
+  "description": "Standing engineering and reply-shape rules, proof-first CLI checks (red-check, arch-boundary-check, mutate, public-export-scan), and profile/eval/layout ESM libraries (product-profile, domain-eval-check, file-layout-check, plan-pass).",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Audit this repo and give me a concise status report",
+    "Run adversarial review on the latest diff and verify root cause",
+    "Frame and mock this screen through Compound Design (/cd)"
+  ]
+}
